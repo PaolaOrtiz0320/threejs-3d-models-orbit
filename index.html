@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<title>three.js webgl - orbit controls</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+	<link type="text/css" rel="stylesheet" href="./css/main.css">
+	<style>
+		body {
+			background-color: #ccc;
+			color: #000;
+		}
+
+		a {
+			color: #f00;
+		}
+	</style>
+</head>
+
+<body>
+	<div id="info">
+		<a href="https://threejs.org" target="_blank" rel="noopener">three.js</a> - orbit controls
+	</div>
+
+	<script type="importmap">
+			{
+				"imports": {
+					"three": "./build/three.module.js",
+					"three/addons/": "./jsm/"
+				}
+			}
+		</script>
+
+	<script type="module" src="./js/main.js"></script>
+
+		<nav
+			style="position:fixed;inset:0 auto auto 0;height:56px;width:100%;display:flex;align-items:center;gap:16px;padding:0 16px;background:#0f172a;color:#e2e8f0;z-index:10;">
+			<strong>Orbit Controls</strong>
+			<span style="opacity:.7">|</span>
+		</nav>
+		<!-- FOOTER -->
+		<footer
+			style="position:fixed;inset:auto 0 0 0;height:40px;display:flex;align-items:center;justify-content:center;background:#0f172a;color:#cbd5e1;font:12px/1.2 system-ui;z-index:10;">
+			Hecho por <strong style="margin:0 6px;">Paola Ortiz</strong> · ITIC’s · 2025
+		</footer>
+
+</body>
+
+</html>
